@@ -1,16 +1,15 @@
-## Hi there 👋
+# Jeff Wilkowski
 
-<!--
-**wilkowskij/wilkowskij** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Technical Product Manager | AI workflows, integrations, and SaaS**
 
-Here are some ideas to get you started:
+I turn operational workflows into software people can use. I define what the product needs to do, where automation helps, and how we'll know the result is ready to ship.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What it shows |
+| --- | --- |
+| [SetWise: workout analytics case study](https://github.com/wilkowskij/wilkowskij/blob/main/setwise-case-study.md) | Product decisions, data integrity, and regression coverage in a mobile workout journal. The application repository is private; the example uses invented data. |
+| [UX Design Max](https://github.com/wilkowskij/UX_Design_Max) | A packaged Claude Code skill that separates research, design, implementation, and review, with an escalation rule and documented review limitations. |
+| [Track Lab](https://track-builder-loop-race.vercel.app/) | A mobile-friendly build guide for toy tracks. Claude owned the guide design; Codex owned the data and behavior. I set the scope and acceptance criteria. |
+
+I’m especially interested in products that combine AI with clear rules, reliable integrations, and human review where it matters.
